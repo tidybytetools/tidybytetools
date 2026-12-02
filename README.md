@@ -6,7 +6,7 @@ Small tools that clean up messy data. Each one does one job and does it well.
 
 - Website: [tidybytetools.github.io](https://tidybytetools.github.io)
 - API: [tidybytetools.github.io/api](https://tidybytetools.github.io/api/)
-- Pay-per-use on [Apify](https://apify.com/tidybytetools)
+- Pay-per-use on [Apify](https://apify.com/tidybytetools?ref=readme)
 - Paid downloads on [Gumroad](https://tidybyte.gumroad.com)
 
 ## Free tools
@@ -37,16 +37,16 @@ You can try it without a key, with a small daily limit. A free key raises that l
 
 Small Actors you can call from the Apify Store or from Apify MCP. You pay only for saved results.
 
-- [PDF Table Extractor](https://apify.com/tidybytetools/pdf-table-pull) — PDF tables to CSV, Excel or JSON.
-- [Doc to Markdown](https://apify.com/tidybytetools/doc-to-markdown) — PDF, Word and web pages to Markdown.
-- [Broken Link Checker](https://apify.com/tidybytetools/broken-link-checker) — status codes, redirects and sitemaps.
-- [CSV & Excel Data Cleaner](https://apify.com/tidybytetools/csv-excel-data-cleaner) — dedupe and fix dates, emails and phones.
-- [Base64 Encode or Decode](https://apify.com/tidybytetools/base64-encode-decode) — encode or decode Base64.
-- [HTML Table Extractor](https://apify.com/tidybytetools/html-table-extractor) — web tables to CSV and JSON.
-- [Markdown Chunker for RAG](https://apify.com/tidybytetools/markdown-rag-chunker) — split Markdown by headings.
-- [JSON to CSV Converter](https://apify.com/tidybytetools/json-to-csv-flattener) — flatten nested JSON.
+- [PDF Table Extractor](https://apify.com/tidybytetools/pdf-table-pull?ref=readme) — PDF tables to CSV, Excel or JSON.
+- [Doc to Markdown](https://apify.com/tidybytetools/doc-to-markdown?ref=readme) — PDF, Word and web pages to Markdown.
+- [Broken Link Checker](https://apify.com/tidybytetools/broken-link-checker?ref=readme) — status codes, redirects and sitemaps.
+- [CSV & Excel Data Cleaner](https://apify.com/tidybytetools/csv-excel-data-cleaner?ref=readme) — dedupe and fix dates, emails and phones.
+- [Base64 Encode or Decode](https://apify.com/tidybytetools/base64-encode-decode?ref=readme) — encode or decode Base64.
+- [HTML Table Extractor](https://apify.com/tidybytetools/html-table-extractor?ref=readme) — web tables to CSV and JSON.
+- [Markdown Chunker for RAG](https://apify.com/tidybytetools/markdown-rag-chunker?ref=readme) — split Markdown by headings.
+- [JSON to CSV Converter](https://apify.com/tidybytetools/json-to-csv-flattener?ref=readme) — flatten nested JSON.
 
-All Actors: [apify.com/tidybytetools](https://apify.com/tidybytetools).
+All Actors: [apify.com/tidybytetools](https://apify.com/tidybytetools?ref=readme).
 
 ## Paid downloads
 
