@@ -6,7 +6,7 @@ Small tools that clean up messy data. Each one does one job and does it well.
 
 - Website: [tidybytetools.com](https://tidybytetools.com)
 - About, security and how we test: [About](https://tidybytetools.com/about/) · [Security](https://tidybytetools.com/security/) · [AI agents](https://tidybytetools.com/agents/)
-- API: [tidybytetools.com/api](https://tidybytetools.com/api/)
+- API: [api.tidybytetools.com](https://api.tidybytetools.com) · [Docs](https://tidybytetools.com/api/) · [Status](https://status.tidybytetools.com/)
 - Pay-per-use on [Apify](https://apify.com/tidybytetools?ref=readme)
 - Paid downloads on [Gumroad](https://tidybyte.gumroad.com)
 
@@ -23,14 +23,15 @@ These run on your computer. No API key. They also work as MCP servers for AI hel
 - [json-repair-lite](https://github.com/tidybytetools/json-repair-lite) repairs broken or incomplete JSON.
 - [hash-lite](https://github.com/tidybytetools/hash-lite) hashes text or local files with SHA-256, SHA-1, MD5 and SHA-512.
 
-Install any of them with one line, like `pip install pdf-table-pull-lite`. They are also listed on the [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.tidybytetools) and [Glama](https://glama.ai/mcp/servers?query=author%3A%40tidybytetools).
+Install any of them with one line, like `pip install pdf-table-pull-lite`. They are also listed on the [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=tidybytetools) and [Glama](https://glama.ai/mcp/servers?query=author%3A%40tidybytetools).
 
 ## Our API
 
 A simple HTTPS API and remote MCP for the same kinds of jobs, such as JSON repair, hashing and Base64.
 
 - Docs and pricing: [tidybytetools.com/api](https://tidybytetools.com/api/)
-- Endpoint: [tidybytetools.tidybytetools.workers.dev](https://tidybytetools.tidybytetools.workers.dev)
+- Endpoint: [api.tidybytetools.com](https://api.tidybytetools.com)
+- Remote MCP: `https://api.tidybytetools.com/mcp`
 
 You can try it without a key, with a small daily limit. A free key raises that limit. Paid plans are listed on the API page.
 
@@ -51,7 +52,7 @@ All Actors: [apify.com/tidybytetools](https://apify.com/tidybytetools?ref=readme
 
 ## Paid downloads
 
-Bigger versions that run on your computer are on [Gumroad](https://tidybyte.gumroad.com). Every paid tool has a 30-day refund.
+Bigger versions that run on your computer are on [Gumroad](https://tidybyte.gumroad.com). If something you bought does not work, email support@tidybytetools.com and we will help.
 
 ## Help
 
