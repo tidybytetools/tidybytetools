@@ -4,8 +4,9 @@
 
 Small tools that clean up messy data. Each one does one job and does it well.
 
-- Website: [tidybytetools.github.io](https://tidybytetools.com)
-- API: [tidybytetools.github.io/api](https://tidybytetools.com/api/)
+- Website: [tidybytetools.com](https://tidybytetools.com)
+- About, security and how we test: [About](https://tidybytetools.com/about/) · [Security](https://tidybytetools.com/security/) · [AI agents](https://tidybytetools.com/agents/)
+- API: [tidybytetools.com/api](https://tidybytetools.com/api/)
 - Pay-per-use on [Apify](https://apify.com/tidybytetools?ref=readme)
 - Paid downloads on [Gumroad](https://tidybyte.gumroad.com)
 
@@ -28,7 +29,7 @@ Install any of them with one line, like `pip install pdf-table-pull-lite`. They 
 
 A simple HTTPS API and remote MCP for the same kinds of jobs, such as JSON repair, hashing and Base64.
 
-- Docs and pricing: [tidybytetools.github.io/api](https://tidybytetools.com/api/)
+- Docs and pricing: [tidybytetools.com/api](https://tidybytetools.com/api/)
 - Endpoint: [tidybytetools.tidybytetools.workers.dev](https://tidybytetools.tidybytetools.workers.dev)
 
 You can try it without a key, with a small daily limit. A free key raises that limit. Paid plans are listed on the API page.
