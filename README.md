@@ -32,6 +32,7 @@ A simple HTTPS API and remote MCP for the same kinds of jobs, such as JSON repai
 - Docs and pricing: [tidybytetools.com/api](https://tidybytetools.com/api/)
 - Endpoint: [api.tidybytetools.com](https://api.tidybytetools.com)
 - Remote MCP: `https://api.tidybytetools.com/mcp`
+- Live status and score: [![mcptry](https://mcptry.com/badge/com.tidybytetools/api)](https://mcptry.com/servers/com.tidybytetools/api)
 
 You can try it without a key, with a small daily limit. A free key raises that limit. Paid plans are listed on the API page.
 
