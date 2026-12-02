@@ -23,7 +23,7 @@ These run on your computer. No API key. They also work as MCP servers for AI hel
 - [json-repair-lite](https://github.com/tidybytetools/json-repair-lite) repairs broken or incomplete JSON.
 - [hash-lite](https://github.com/tidybytetools/hash-lite) hashes text or local files with SHA-256, SHA-1, MD5 and SHA-512.
 
-Install any of them with one line, like `pip install pdf-table-pull-lite`. They are also listed on the [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=tidybytetools) and [Glama](https://glama.ai/mcp/servers?query=author%3A%40tidybytetools).
+Install any of them with one line, like `pip install pdf-table-pull-lite`. PyPI releases are published with [Trusted Publishing](https://docs.pypi.org/trusted-publishers/), so you can check the provenance on each package's Security tab. They are also listed on the [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=tidybytetools) and rated A on [Glama](https://glama.ai/mcp/servers?query=author%3A%40tidybytetools).
 
 ## Our API
 
