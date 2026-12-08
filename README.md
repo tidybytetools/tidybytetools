@@ -4,11 +4,11 @@
 
 Small tools that clean up messy data. Each one does one job and does it well.
 
-- Website: [tidybytetools.com](https://tidybytetools.com)
-- About, security and how we test: [About](https://tidybytetools.com/about/) · [Security](https://tidybytetools.com/security/) · [AI agents](https://tidybytetools.com/agents/)
-- API: [api.tidybytetools.com](https://api.tidybytetools.com) · [Docs](https://tidybytetools.com/api/) · [Status](https://status.tidybytetools.com/)
+- Website: [tidybytetools.com](https://tidybytetools.com?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools)
+- About, security and how we test: [About](https://tidybytetools.com/about/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools) · [Security](https://tidybytetools.com/security/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools) · [AI agents](https://tidybytetools.com/agents/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools)
+- API: [api.tidybytetools.com](https://api.tidybytetools.com) · [Docs](https://tidybytetools.com/api/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools) · [Status](https://status.tidybytetools.com/)
 - Pay-per-use on [Apify](https://apify.com/tidybytetools?ref=readme)
-- Paid downloads on [Gumroad](https://tidybyte.gumroad.com)
+- Paid downloads on [Gumroad](https://tidybyte.gumroad.com?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools)
 
 ## Free tools
 
@@ -29,7 +29,7 @@ Install any of them with one line, like `pip install pdf-table-pull-lite`. PyPI 
 
 A simple HTTPS API and remote MCP for the same kinds of jobs, such as JSON repair, hashing and Base64.
 
-- Docs and pricing: [tidybytetools.com/api](https://tidybytetools.com/api/)
+- Docs and pricing: [tidybytetools.com/api](https://tidybytetools.com/api/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools)
 - Endpoint: [api.tidybytetools.com](https://api.tidybytetools.com)
 - Remote MCP: `https://api.tidybytetools.com/mcp`
 - Live status and score: [![mcptry](https://mcptry.com/badge/com.tidybytetools/api)](https://mcptry.com/servers/com.tidybytetools/api)
@@ -53,7 +53,7 @@ All Actors: [apify.com/tidybytetools](https://apify.com/tidybytetools?ref=readme
 
 ## Paid downloads
 
-Bigger versions that run on your computer are on [Gumroad](https://tidybyte.gumroad.com). If something you bought does not work, email support@tidybytetools.com and we will help.
+Bigger versions that run on your computer are on [Gumroad](https://tidybyte.gumroad.com?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools). If something you bought does not work, email support@tidybytetools.com and we will help.
 
 ## Help
 
