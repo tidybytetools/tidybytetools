@@ -1,90 +1,78 @@
-<img src="assets/banner.png" alt="Tidy Byte Tools: small tools that clean up messy data" width="100%">
+<img src="assets/banner.png" alt="Tidy Byte Tools: MCP, AI agent, and data developer tools" width="100%">
 
 # Tidy Byte Tools
 
-Small tools that clean up messy data. Each one does one job and does it well.
+Developer tools, linters, and data pipelines for AI agents and MCP servers. Open-source CLIs on GitHub & PyPI, free no-signup browser tools on Hugging Face, and pay-per-use cloud Actors on Apify.
 
-**Try one now, no install and no signup:**
+**Try our flagship MCP schema & token linter in 5 seconds:**
 
 ```bash
-uvx doc2md-lite report.pdf    # writes report.md: clean Markdown, tables kept
+pip install mcp-tool-lint          # or: brew install tidybytetools/tap/mcp-tool-lint
+mcp-tool-lint scan tools.json      # 30 rules: broken JSON Schema, token bloat, prompt injection, SARIF
 ```
 
-Prefer your browser? Use the [free browser tools](https://tidybytetools.com/tools/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools).
+Or convert a PDF to clean Markdown with zero setup:
 
-- Website: [tidybytetools.com](https://tidybytetools.com?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools)
-- About, security and how we test: [About](https://tidybytetools.com/about/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools) · [Security](https://tidybytetools.com/security/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools) · [AI agents](https://tidybytetools.com/agents/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools)
-- API: [api.tidybytetools.com](https://api.tidybytetools.com) · [Docs](https://tidybytetools.com/api/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools) · [Status](https://status.tidybytetools.com/)
-- Pay-per-use on [Apify](https://apify.com/tidybytetools?ref=readme)
-- Paid downloads on [Gumroad](https://tidybyte.gumroad.com?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools)
-- Benchmark: [tidybytetools.com/benchmarks](https://tidybytetools.com/benchmarks/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools), our tools vs Docling, Unstructured, LangChain and more, wins and losses
-- Free browser tools: [tidybytetools.com/tools](https://tidybytetools.com/tools/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools)
+```bash
+uvx doc2md-lite report.pdf         # writes report.md with tables kept
+```
 
-## Free tools
+- **Website:** [tidybytetools.com](https://tidybytetools.com?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools) · [All Tools](https://tidybytetools.com/tools/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools) · [Try in Browser](https://tidybytetools.com/try/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools) · [2027 Guides](https://tidybytetools.com/guides/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools)
+- **Hugging Face:** [7 Free Browser Spaces + 2,059-Server MCP Dataset](https://huggingface.co/tidybytetools)
+- **PyPI:** [mcp-tool-lint](https://pypi.org/project/mcp-tool-lint/) (Trusted Publishing)
+- **Apify Store:** [Pay-per-use Cloud Actors](https://apify.com/tidybytetools?ref=readme)
+- **API & Remote MCP:** [api.tidybytetools.com](https://api.tidybytetools.com) · [Docs](https://tidybytetools.com/api/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools) · [Status](https://status.tidybytetools.com/)
+- **Community:** [DEV.to](https://dev.to/tidybytetools) · [X (@tidybytetool)](https://x.com/tidybytetool) · [Benchmarks](https://tidybytetools.com/benchmarks/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools) · [Security](https://tidybytetools.com/security/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools)
 
-These run on your computer. No API key. They also work as MCP servers for AI helpers.
+---
 
-- [json-shaper-lite](https://github.com/tidybytetools/json-shaper-lite) turns notes, CSV and Markdown tables into clean JSON.
-- [pdf-table-pull-lite](https://github.com/tidybytetools/pdf-table-pull-lite) pulls tables out of text PDFs into CSV.
-- [doc2md-lite](https://github.com/tidybytetools/doc2md-lite) turns text PDFs and web pages into clean Markdown.
-- [link-check-lite](https://github.com/tidybytetools/link-check-lite) checks a list of links and shows which ones are broken or redirect.
-- [md-chunk-lite](https://github.com/tidybytetools/md-chunk-lite) splits Markdown by heading so an AI can read it.
-- [base64-lite](https://github.com/tidybytetools/base64-lite) encodes or decodes Base64 for text and local files.
-- [json-repair-lite](https://github.com/tidybytetools/json-repair-lite) repairs broken or incomplete JSON.
-- [hash-lite](https://github.com/tidybytetools/hash-lite) hashes text or local files with SHA-256, SHA-1, MD5 and SHA-512.
+## Flagship: `mcp-tool-lint` v1.1.1 + 2027 MCP Registry Audit
 
-Install any of them with one line, like `pip install pdf-table-pull-lite`. PyPI releases are published with [Trusted Publishing](https://docs.pypi.org/trusted-publishers/), so you can check the provenance on each package's Security tab. They are also listed on the [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=tidybytetools) and rated A on [Glama](https://glama.ai/mcp/servers?query=author%3A%40tidybytetools).
+- **[mcp-tool-lint](https://github.com/tidybytetools/mcp-tool-lint)** — 30-rule linter for MCP `tools/list` schemas: catches broken JSON Schema (dangling `$ref`, invalid `additionalProperties`, Gemini/OpenAI/Claude incompatibilities), token bloat, missing safety annotations, and prompt-injection patterns. Zero dependencies, MIT.
+  - **Install:** [PyPI](https://pypi.org/project/mcp-tool-lint/) · [Homebrew Tap](https://github.com/tidybytetools/homebrew-tap) · [GitHub Action + SARIF](https://github.com/tidybytetools/mcp-tool-lint-action) · [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=tidybytetools)
+- **[Official MCP Registry Audit Dataset (2027)](https://huggingface.co/datasets/tidybytetools/official-mcp-registry-audit-2027)** — Open Hugging Face dataset auditing **2,059 live MCP servers (25,092 tools)** for schema failures and token cost.
 
-## Use them in your stack
+---
 
-The same jobs, inside the tools you already build with.
+## 7 Free Browser Tools (No Signup — Hugging Face Spaces)
 
-- [langchain-tidybytetools](https://github.com/tidybytetools/langchain-tidybytetools): PDF table, PDF and HTML to Markdown loaders, and a Markdown splitter for LangChain.
-- [llama-index-tidybytetools](https://github.com/tidybytetools/llama-index-tidybytetools): the same readers and splitter for LlamaIndex.
-- [n8n-nodes-tidybytetools](https://github.com/tidybytetools/n8n-nodes-tidybytetools): an n8n node that repairs JSON, chunks Markdown, normalizes dates and more. It also works as an AI Agent tool.
-- MCP servers for Claude, Cursor and other AI helpers: listed on the [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=tidybytetools) and rated A on [Glama](https://glama.ai/mcp/servers?query=author%3A%40tidybytetools).
+| Tool | What it does | Run free in browser |
+| --- | --- | --- |
+| **MCP Tool Lint** | 30-rule MCP `inputSchema` & token-cost auditor | [Open Space](https://huggingface.co/spaces/tidybytetools/mcp-tool-lint) |
+| **SKILL.md & AGENTS.md Validator** | Lint `SKILL.md`, `AGENTS.md`, and `CLAUDE.md` frontmatter & rules | [Open Space](https://huggingface.co/spaces/tidybytetools/skill-md-validator) |
+| **PDF Table Pull** | Preview clean PDF table extraction to JSON & CSV for RAG | [Open Space](https://huggingface.co/spaces/tidybytetools/pdf-table-pull) |
+| **Markdown RAG Chunker** | Heading-aware, code-safe Markdown splitter for LLMs | [Open Space](https://huggingface.co/spaces/tidybytetools/markdown-rag-chunker) |
+| **llms.txt Validator** | Validate `llms.txt` structure, links, and AI readability | [Open Space](https://huggingface.co/spaces/tidybytetools/llms-txt-validator) |
+| **SEO Meta & JSON-LD Audit** | Audit page titles, meta tags, Open Graph, and JSON-LD | [Open Space](https://huggingface.co/spaces/tidybytetools/seo-meta-jsonld-audit) |
+| **Website Contact Extractor** | Pull public emails, phones, and social links from HTML | [Open Space](https://huggingface.co/spaces/tidybytetools/website-contact-extractor) |
 
-## Benchmark
+---
 
-We run our free tools and popular free tools on the same messy files, and we publish every result, wins and losses. From the Dec 21, 2026 run:
+## Free Local CLIs & MCP Servers
 
-- PDF to Markdown starts in 0.08 s with doc2md-lite, vs 8 s for Docling, and leaves 0 of 12 running headers, footers and watermarks (Docling leaves 3).
-- PDF tables: 100% of cells in the right place, vs 83.3% for Docling.
-- Markdown chunking: 0 broken tables and 0 broken code blocks, vs 20 and 10 for LangChain's header + recursive splitter.
+Run locally with no API key. Every tool works as both a CLI and an MCP server (listed on the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=tidybytetools) and rated A on [Glama](https://glama.ai/mcp/servers?query=author%3A%40tidybytetools)):
 
-Full results and method: [tidybytetools.com/benchmarks](https://tidybytetools.com/benchmarks/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools) · code and data: [github.com/tidybytetools/benchmarks](https://github.com/tidybytetools/benchmarks).
+- [pdf-table-pull-lite](https://github.com/tidybytetools/pdf-table-pull-lite) — pull tables out of text PDFs into CSV.
+- [doc2md-lite](https://github.com/tidybytetools/doc2md-lite) — turn text PDFs and web pages into clean Markdown.
+- [md-chunk-lite](https://github.com/tidybytetools/md-chunk-lite) — split Markdown by heading with path & line metadata for RAG.
+- [json-repair-lite](https://github.com/tidybytetools/json-repair-lite) — repair broken or cut-off JSON from LLMs and logs.
+- [json-shaper-lite](https://github.com/tidybytetools/json-shaper-lite) — turn notes, CSV, and Markdown tables into typed JSON.
+- [link-check-lite](https://github.com/tidybytetools/link-check-lite) — check URL lists for 404s and redirect chains.
+- [base64-lite](https://github.com/tidybytetools/base64-lite) & [hash-lite](https://github.com/tidybytetools/hash-lite) — local Base64 and SHA-256/SHA-512 checksums.
 
-## Our API
+---
 
-A simple HTTPS API and remote MCP for the same kinds of jobs, such as JSON repair, hashing and Base64.
+## Framework Integrations & Agent Skills
 
-- Docs and pricing: [tidybytetools.com/api](https://tidybytetools.com/api/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools)
-- Endpoint: [api.tidybytetools.com](https://api.tidybytetools.com)
-- Remote MCP: `https://api.tidybytetools.com/mcp`
-- Live status and score: [![mcptry](https://mcptry.com/badge/com.tidybytetools/api)](https://mcptry.com/servers/com.tidybytetools/api)
+- [agent-skills](https://github.com/tidybytetools/agent-skills) — task-focused Agent Skills for Claude Code, Cursor, and Codex.
+- [n8n-apify-workflows](https://github.com/tidybytetools/n8n-apify-workflows) & [n8n-nodes-tidybytetools](https://github.com/tidybytetools/n8n-nodes-tidybytetools) — production n8n workflows and community node.
+- [langchain-tidybytetools](https://github.com/tidybytetools/langchain-tidybytetools) — document loaders and Markdown splitter for LangChain.
+- [llama-index-tidybytetools](https://github.com/tidybytetools/llama-index-tidybytetools) — readers and node parsers for LlamaIndex.
 
-You can try it without a key, with a small daily limit. A free key raises that limit. Paid plans are listed on the API page.
+---
 
-## Pay-per-use on Apify
+## Hosted API, Remote MCP & Apify Actors
 
-Small Actors you can call from the Apify Store or from Apify MCP. You pay only for saved results.
-
-- [PDF Table Extractor](https://apify.com/tidybytetools/pdf-table-pull?ref=readme) — PDF tables to CSV, Excel or JSON.
-- [Doc to Markdown](https://apify.com/tidybytetools/doc-to-markdown?ref=readme) — PDF, Word and web pages to Markdown.
-- [Broken Link Checker](https://apify.com/tidybytetools/broken-link-checker?ref=readme) — status codes, redirects and sitemaps.
-- [CSV & Excel Data Cleaner](https://apify.com/tidybytetools/csv-excel-data-cleaner?ref=readme) — dedupe and fix dates, emails and phones.
-- [Base64 Encode or Decode](https://apify.com/tidybytetools/base64-encode-decode?ref=readme) — encode or decode Base64.
-- [HTML Table Extractor](https://apify.com/tidybytetools/html-table-extractor?ref=readme) — web tables to CSV and JSON.
-- [Markdown Chunker for RAG](https://apify.com/tidybytetools/markdown-rag-chunker?ref=readme) — split Markdown by headings.
-- [JSON to CSV Converter](https://apify.com/tidybytetools/json-to-csv-flattener?ref=readme) — flatten nested JSON.
-
-All Actors: [apify.com/tidybytetools](https://apify.com/tidybytetools?ref=readme).
-
-## Paid downloads
-
-Bigger versions that run on your computer are on [Gumroad](https://tidybyte.gumroad.com?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools). If something you bought does not work, email support@tidybytetools.com and we will help.
-
-## Help
-
-Found a bug? Open an issue on the tool's repo and we will take a look.
-Bought a paid tool? Reply to your Gumroad receipt email.
+- **Hosted API & Remote MCP:** `https://api.tidybytetools.com/mcp` ([Docs](https://tidybytetools.com/api/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools)) · [![mcptry](https://mcptry.com/badge/com.tidybytetools/api)](https://mcptry.com/servers/com.tidybytetools/api)
+- **Pay-per-use on Apify:** [PDF Table Extractor](https://apify.com/tidybytetools/pdf-table-pull?ref=readme) · [Doc to Markdown](https://apify.com/tidybytetools/doc-to-markdown?ref=readme) · [Markdown RAG Chunker](https://apify.com/tidybytetools/markdown-rag-chunker?ref=readme) · [SEO Meta & JSON-LD Audit](https://apify.com/tidybytetools/seo-meta-jsonld-audit?ref=readme) · [Website Contact Finder](https://apify.com/tidybytetools/website-contact-finder?ref=readme) · [Broken Link Checker](https://apify.com/tidybytetools/broken-link-checker?ref=readme) · [All Actors →](https://apify.com/tidybytetools?ref=readme)
+- **Offline Paid Bundles:** [Gumroad](https://tidybyte.gumroad.com?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools) · Support: `support@tidybytetools.com`
