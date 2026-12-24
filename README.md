@@ -76,3 +76,56 @@ Run locally with no API key. Every tool works as both a CLI and an MCP server (l
 - **Hosted API & Remote MCP:** `https://api.tidybytetools.com/mcp` ([Docs](https://tidybytetools.com/api/?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools)) · [![mcptry](https://mcptry.com/badge/com.tidybytetools/api)](https://mcptry.com/servers/com.tidybytetools/api)
 - **Pay-per-use on Apify:** [PDF Table Extractor](https://apify.com/tidybytetools/pdf-table-pull?ref=readme) · [Doc to Markdown](https://apify.com/tidybytetools/doc-to-markdown?ref=readme) · [Markdown RAG Chunker](https://apify.com/tidybytetools/markdown-rag-chunker?ref=readme) · [SEO Meta & JSON-LD Audit](https://apify.com/tidybytetools/seo-meta-jsonld-audit?ref=readme) · [Website Contact Finder](https://apify.com/tidybytetools/website-contact-finder?ref=readme) · [Broken Link Checker](https://apify.com/tidybytetools/broken-link-checker?ref=readme) · [All Actors →](https://apify.com/tidybytetools?ref=readme)
 - **Offline Paid Bundles:** [Gumroad](https://tidybyte.gumroad.com?utm_source=github&utm_medium=readme&utm_campaign=tidybytetools) · Support: `support@tidybytetools.com`
+
+---
+
+## Remote MCP Setup & Configuration (`com.tidybytetools/api`)
+
+Connect any MCP-compatible client directly to the hosted Streamable HTTP server at `https://api.tidybytetools.com/mcp` — no local install or API key required to start (19 stateless, read-only developer & data tools including JSON repair, YAML/XML conversion, Markdown RAG chunking, HTML sanitization, JWT decode, cron parsing, and URL-to-Markdown).
+
+### Claude Code
+```bash
+claude mcp add --transport http tidy-byte-tools https://api.tidybytetools.com/mcp
+```
+
+### Cursor (`.cursor/mcp.json`)
+```json
+{
+  "mcpServers": {
+    "tidy-byte-tools": {
+      "url": "https://api.tidybytetools.com/mcp"
+    }
+  }
+}
+```
+
+### VS Code (`.vscode/mcp.json`)
+```json
+{
+  "servers": {
+    "tidy-byte-tools": {
+      "type": "http",
+      "url": "https://api.tidybytetools.com/mcp"
+    }
+  }
+}
+```
+
+### Optional Free API Key (Higher Rate Limits)
+Anonymous calls work out of the box. For higher daily limits, mint a free key and pass it as a Bearer token:
+```bash
+curl -sS -X POST https://api.tidybytetools.com/keys
+# Then send: Authorization: Bearer <your-key>
+```
+
+### Verify Connection
+```bash
+curl -sS -X POST https://api.tidybytetools.com/mcp \
+  -H "Content-Type: application/json" \
+  -H "Accept: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}'
+```
+
+- **MCP Discovery:** `https://api.tidybytetools.com/.well-known/mcp.json`
+- **OpenAPI Spec:** `https://api.tidybytetools.com/openapi.json`
+- **License:** MIT (see [`LICENSE`](./LICENSE))
